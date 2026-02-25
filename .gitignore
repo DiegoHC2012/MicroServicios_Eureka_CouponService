@@ -1,0 +1,33 @@
+couponservice/HELP.md
+couponservice/target/
+couponservice/.mvn/wrapper/maven-wrapper.jar
+!couponservice/**/src/main/**/target/
+!couponservice/**/src/test/**/target/
+
+### STS ###
+couponservice/.apt_generated
+couponservice/.classpath
+couponservice/.factorypath
+couponservice/.project
+couponservice/.settings
+couponservice/.springBeans
+couponservice/.sts4-cache
+
+### IntelliJ IDEA ###
+couponservice/.idea
+couponservice/*.iws
+couponservice/*.iml
+couponservice/*.ipr
+
+### NetBeans ###
+couponservice/nbproject/private/
+couponservice/nbbuild/
+couponservice/dist/
+couponservice/nbdist/
+couponservice/.nb-gradle/
+couponservice/build/
+!couponservice/**/src/main/**/build/
+!couponservice/**/src/test/**/build/
+
+### VS Code ###
+couponservice/.vscode/
